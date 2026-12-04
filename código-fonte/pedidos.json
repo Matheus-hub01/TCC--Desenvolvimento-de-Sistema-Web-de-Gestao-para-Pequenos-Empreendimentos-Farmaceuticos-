@@ -1,0 +1,510 @@
+[
+    {
+        "numero": 1045,
+        "cliente": "Matheus Henrique",
+        "data": "26\/10\/2026 15:29",
+        "hora": "15:29",
+        "criado-em": 1793039344,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            },
+            {
+                "codigo": "0000034702",
+                "nome": "Bloco Polidor Unha 4 Lados",
+                "quantidade": 1,
+                "preco": 11,
+                "subtotal": 11
+            }
+        ],
+        "total": 25.5
+    },
+    {
+        "numero": 1046,
+        "cliente": "Matheus Henrique",
+        "data": "26\/10\/2026 15:29",
+        "hora": "15:29",
+        "criado-em": 1793039362,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            },
+            {
+                "codigo": "0000027888",
+                "nome": "Abaixador Lingua Pacote",
+                "quantidade": 1,
+                "preco": 7.99,
+                "subtotal": 7.99
+            }
+        ],
+        "total": 12.89
+    },
+    {
+        "numero": 1042,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 10:29",
+        "hora": "10:29",
+        "criado-em": 1795094985,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000032634",
+                "nome": "Oleo de Primula Max 60 comprimidos 1000mg Katigua",
+                "quantidade": 1,
+                "preco": 54.99,
+                "subtotal": 54.99
+            }
+        ],
+        "total": 54.99
+    },
+    {
+        "numero": 1043,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 13:32",
+        "hora": "13:32",
+        "criado-em": 1795105934,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            }
+        ],
+        "total": 14.5
+    },
+    {
+        "numero": 1047,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 15:02",
+        "hora": "15:02",
+        "criado_em": 1795111377,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            }
+        ],
+        "total": 4.9,
+        "token_retirada": "e280ebe8bdf9a7bbbce560bc3155b1aa"
+    },
+    {
+        "numero": 1048,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 15:17",
+        "hora": "15:17",
+        "criado_em": 1795112237,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            },
+            {
+                "codigo": "0000034702",
+                "nome": "Bloco Polidor Unha 4 Lados",
+                "quantidade": 1,
+                "preco": 11,
+                "subtotal": 11
+            }
+        ],
+        "total": 25.5,
+        "token_retirada": "171f41e2681442bc19ae3a5cf50358fd"
+    },
+    {
+        "numero": 1049,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 15:21",
+        "hora": "15:21",
+        "criado_em": 1795112486,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000027888",
+                "nome": "Abaixador Lingua Pacote",
+                "quantidade": 1,
+                "preco": 7.99,
+                "subtotal": 7.99
+            },
+            {
+                "codigo": "0010001371",
+                "nome": "Aas Protect com 30",
+                "quantidade": 1,
+                "preco": 23.89,
+                "subtotal": 23.89
+            }
+        ],
+        "total": 31.880000000000003,
+        "token_retirada": "74228fc80fd8a9255fc2e9a2c9b2ceae"
+    },
+    {
+        "numero": 1050,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 15:39",
+        "hora": "15:39",
+        "criado_em": 1795113557,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            }
+        ],
+        "total": 4.9,
+        "token_retirada": "33e00e9fd79b3d9cd6c4c6a53e98d78a"
+    },
+    {
+        "numero": 1051,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 16:57",
+        "hora": "16:57",
+        "criado_em": 1795118262,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            }
+        ],
+        "total": 4.9,
+        "token_retirada": "6e97b84ed1f418217210c61b93566761"
+    },
+    {
+        "numero": 1052,
+        "cliente": "Matheus H",
+        "data": "19\/11\/2026 17:03",
+        "hora": "17:03",
+        "criado_em": 1795118639,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000034702",
+                "nome": "Bloco Polidor Unha 4 Lados",
+                "quantidade": 1,
+                "preco": 11,
+                "subtotal": 11
+            }
+        ],
+        "total": 11,
+        "token_retirada": "7794d3734385e04586f0bf68f3179595"
+    },
+    {
+        "numero": 1053,
+        "cliente": "Ma H",
+        "data": "19\/11\/2026 17:08",
+        "hora": "17:08",
+        "criado_em": 1795118898,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000000002",
+                "nome": "8 Y Po Liof 250 Ui Fa + D 10 M +",
+                "quantidade": 1,
+                "preco": 558.64,
+                "subtotal": 558.64
+            }
+        ],
+        "total": 558.64,
+        "token_retirada": "db23db22278c1e3e00ef9116c752598a"
+    },
+    {
+        "numero": 1054,
+        "cliente": "Matheus A",
+        "data": "19\/11\/2026 19:33",
+        "hora": "19:33",
+        "criado_em": 1795127583,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000000014",
+                "nome": "A Saude Mulher suspensão frasco\/150mL",
+                "quantidade": 1,
+                "preco": 23.59,
+                "subtotal": 23.59
+            },
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            }
+        ],
+        "total": 38.09,
+        "token_retirada": "ca6ebe6265df1a1478bc61bb786f1bbb"
+    },
+    {
+        "numero": 1055,
+        "cliente": "Matheus A",
+        "data": "19\/11\/2026 20:21",
+        "hora": "20:21",
+        "criado_em": 1795130499,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000034702",
+                "nome": "Bloco Polidor Unha 4 Lados",
+                "quantidade": 1,
+                "preco": 11,
+                "subtotal": 11
+            }
+        ],
+        "total": 11,
+        "token_retirada": "f73a4e7048d23f3c259b0e6e9adbe7e1"
+    },
+    {
+        "numero": 1056,
+        "cliente": "Matheus A",
+        "data": "19\/11\/2026 20:35",
+        "hora": "20:35",
+        "criado_em": 1795131345,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000032634",
+                "nome": "Oleo de Primula Max 60 comprimidos 1000mg Katigua",
+                "quantidade": 1,
+                "preco": 54.99,
+                "subtotal": 54.99
+            }
+        ],
+        "total": 54.99,
+        "token_retirada": "ea911002dd31d9d1d8d92837d97a9713"
+    },
+    {
+        "numero": 1057,
+        "cliente": "Matheus A",
+        "data": "24\/11\/2026 14:10",
+        "hora": "14:10",
+        "criado_em": 1795540218,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000027005",
+                "nome": "Dr Dove Fem 50mL Beauty Finish",
+                "quantidade": 1,
+                "preco": 14.9,
+                "subtotal": 14.9
+            },
+            {
+                "codigo": "0000035497",
+                "nome": "Saborphebo Frescor da Manha 90g",
+                "quantidade": 1,
+                "preco": 7.99,
+                "subtotal": 7.99
+            }
+        ],
+        "total": 22.89,
+        "token_retirada": "b15b85b1e71c49f787365cf2d2e72379"
+    },
+    {
+        "numero": 1058,
+        "cliente": "Matheus A",
+        "data": "24\/11\/2026 14:11",
+        "hora": "14:11",
+        "criado_em": 1795540278,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            }
+        ],
+        "total": 4.9,
+        "token_retirada": "bbe8c92b96367e08334e8d5146d51b40"
+    },
+    {
+        "numero": 1059,
+        "cliente": "Matheus A",
+        "data": "24\/11\/2026 14:30",
+        "hora": "14:30",
+        "criado_em": 1795541406,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            }
+        ],
+        "total": 14.5,
+        "token_retirada": "05c5eb9ff83edf049cd922c211d1dec6"
+    },
+    {
+        "numero": 1060,
+        "cliente": "Matheus A",
+        "data": "24\/11\/2026 14:34",
+        "hora": "14:34",
+        "criado_em": 1795541649,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000000048",
+                "nome": "Ablok 25mg com 30 comprimidos",
+                "quantidade": 1,
+                "preco": 15.84,
+                "subtotal": 15.84
+            }
+        ],
+        "total": 15.84,
+        "token_retirada": "dc964787a827ee2773f786f6b4dc40ce"
+    },
+    {
+        "numero": 1061,
+        "cliente": "Matheus A",
+        "data": "24\/11\/2026 14:42",
+        "hora": "14:42",
+        "criado_em": 1795542161,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            },
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            }
+        ],
+        "total": 19.4,
+        "token_retirada": "435613a3169f567defa8e159e2572f72"
+    },
+    {
+        "numero": 1062,
+        "cliente": "Matheus Almeida",
+        "data": "24\/11\/2026 19:43",
+        "hora": "19:43",
+        "criado_em": 1795560239,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000034702",
+                "nome": "Bloco Polidor Unha 4 Lados",
+                "quantidade": 1,
+                "preco": 11,
+                "subtotal": 11
+            },
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            }
+        ],
+        "total": 15.9,
+        "token_retirada": "a83df4e6cb59e6257b33a91e4b257020"
+    },
+    {
+        "numero": 1063,
+        "cliente": "Matheus Almeida",
+        "data": "24\/11\/2026 19:53",
+        "hora": "19:53",
+        "criado_em": 1795560815,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035844",
+                "nome": "Permanganato de Potassio 3g",
+                "quantidade": 1,
+                "preco": 4.9,
+                "subtotal": 4.9
+            }
+        ],
+        "total": 4.9,
+        "token_retirada": "e407f878caef3415bed795f6c47a5e2f"
+    },
+    {
+        "numero": 1064,
+        "cliente": "Matheus Almeida",
+        "data": "24\/11\/2026 20:00",
+        "hora": "20:00",
+        "criado_em": 1795561215,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000032634",
+                "nome": "Oleo de Primula Max 60 comprimidos 1000mg Katigua",
+                "quantidade": 3,
+                "preco": 54.99,
+                "subtotal": 164.97
+            }
+        ],
+        "total": 164.97,
+        "token_retirada": "9a44b00c552f24a63845d6c89b10861f"
+    },
+    {
+        "numero": 1065,
+        "cliente": "Matheus Almeida",
+        "data": "24\/11\/2026 20:11",
+        "hora": "20:11",
+        "criado_em": 1795561860,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000034702",
+                "nome": "Bloco Polidor Unha 4 Lados",
+                "quantidade": 1,
+                "preco": 11,
+                "subtotal": 11
+            }
+        ],
+        "total": 11,
+        "token_retirada": "86a16ffcd7157e3f38185361432dfe7d"
+    },
+    {
+        "numero": 1066,
+        "cliente": "Matheus H",
+        "data": "04\/12\/2026 15:15",
+        "hora": "15:15",
+        "criado_em": 1796408136,
+        "status": "FINALIZADO",
+        "itens": [
+            {
+                "codigo": "0000035454",
+                "nome": "-Alcool Gel 290 Gr Pharma",
+                "quantidade": 1,
+                "preco": 14.5,
+                "subtotal": 14.5
+            }
+        ],
+        "total": 14.5,
+        "token_retirada": "53e34276c2670476c87d1717424c6348"
+    }
+]
